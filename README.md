@@ -24,11 +24,11 @@
 
 ## ⚡ Executive Summary (Recruiter TL;DR)
 
-> **"CS student applying object-oriented engineering to build reliable, high-performance systems in Python, Java, and C++."**
+> **"AI/ML student building autonomous systems and full-stack applications in Python, Java, and React.js; Samsung Top 10 2025."**
 
 * **Mission-Critical Engineering:** Software Engineer Intern at **7rd.ai (Seven Rounds Defender)**, engineering autonomous drone defense platforms and secure telemetry prototypes for the **Indian Navy** and **Indian Army**.
 * **National Recognition:** Top 10 National Semifinalist at **Samsung Solve for Tomorrow 2025** (selected from 20,000+ teams across India), **India Innovates 2026** National Finalist, and **Google Student Ambassador 2026** (1 of ~50 nationally).
-* **Proven Production Track Record:** 4 end-to-end shipped systems spanning low-latency statistical anomaly detection (<2s latency, <5% false positives), cloud IoT telemetry (1,000+ daily txns), NLP taxonomy engines (70% effort reduction), and real-time medical simulation.
+* **Proven Production Track Record:** 4 end-to-end shipped systems spanning low-latency statistical anomaly detection (<2s latency, <5% false positives), cloud IoT telemetry (1,000+ daily txns), NLP taxonomy engines (70% effort reduction), and voice-first MCP agents.
 * **Core Strengths:** Object-Oriented Design, High-Throughput APIs, Distributed & Embedded Telemetry, Linux/Systems Programming, Data Structures & Algorithms.
 
 ---
@@ -77,11 +77,13 @@
 
 ---
 
-### **04. PulmoCare — Zero-Dependency Real-Time Respiratory Telemetry**
-*HTML5, CSS3, JavaScript, Canvas 2D API • 2026*  
+### **04. ZeroWaste Kitchen — Alexa+ MCP Server & Food Waste Reduction Engine**
+*Python, MCP (FastMCP), SQLite, pytest, Streamable HTTP • 2026*  
+🏆 *Built for Build, Ship, Shape: Amazon Developer Hackathon 2026 (Alexa+ Track)*
 
-* **Predictive Clinical Monitoring:** Engineered a dual-sensor telemetry monitor combining acoustic sputum detection and transcutaneous CO₂ tracking to flag acute respiratory deterioration **2 to 4 hours prior to clinical crisis** for 300M+ COPD patients globally.
-* **Zero-Dependency 2D Rendering:** Built a 60 FPS real-time simulation dashboard and 3-tier emergency alert escalation cascade (Patient → Caregiver → EMS) entirely in **vanilla JavaScript and HTML5 Canvas API** without third-party graphing overhead.
+* **Persistent Household Memory:** Built an open-source Model Context Protocol (MCP) server providing Alexa+ with persistent memory of household food inventory, automated expiry tracking, shopping gap calculation, and waste reports through five stateless tools over Streamable HTTP (MCP spec 2025-11-25).
+* **Ultra-Low Latency Architecture:** Engineered specifically for Alexa+'s strict 500 ms round-trip response limit by keeping LLM calls completely out of the request path, achieving ~10 ms tool execution.
+* **Rigorous Verification:** Validated with 15 automated test suites including end-to-end testing over live HTTP and an interactive browser-based simulator displaying real-time JSON-RPC payload streaming and latency.
 
 ---
 
@@ -90,8 +92,8 @@
 | Category | Technologies & Tools |
 | :--- | :--- |
 | **Languages** | Python, Java, JavaScript, C++, C, TypeScript, SQL, HTML, CSS |
-| **Systems & Cloud** | Linux/Unix, Git, GitHub, AWS (S3, EC2), Docker, MySQL, Postman |
-| **Web & Frameworks** | React.js, Next.js, FastAPI, Electron, Flutter |
+| **Systems & Cloud** | Linux/Unix, Git, GitHub, AWS (S3, EC2), Docker, MySQL, Postman, pytest |
+| **Web & Frameworks** | React.js, Next.js, FastAPI, Electron, Flutter, MCP (Model Context Protocol) |
 | **AI/ML & Data** | TensorFlow, PyTorch, Scikit-learn, Natural Language Processing (NLP), Pandas, NumPy, OpenCV |
 | **Core Engineering** | Object-Oriented Programming (OOP), Data Structures & Algorithms, Distributed Telemetry, Real-time APIs |
 

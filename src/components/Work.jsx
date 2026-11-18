@@ -31,12 +31,12 @@ const projects = [
   },
   {
     num: '04',
-    name: 'PulmoCare',
-    category: 'Respiratory Deterioration Monitor',
-    tools: ['HTML5', 'CSS3', 'JavaScript', 'Canvas API'],
-    description: 'Engineered a dual-sensor respiratory monitoring system combining acoustic and CO2 tracking to flag deterioration 2 to 4 hours before clinical crisis, built for over 300 million COPD patients globally. Built a real-time Canvas 2D dashboard and a 3-tier automated alert escalation system entirely in vanilla JavaScript, without relying on external charting libraries.',
+    name: 'ZeroWaste Kitchen',
+    category: 'Alexa+ MCP Server & Smart Kitchen Memory',
+    tools: ['Python', 'MCP (FastMCP)', 'SQLite', 'pytest', 'Streamable HTTP'],
+    description: 'Built an open-source MCP server that gives Alexa+ persistent memory of household food (expiry tracking, shopping gaps, waste reports) through five stateless tools over Streamable HTTP, following MCP spec 2025-11-25. Designed for Alexa+\'s 500 ms response limit by keeping LLM calls out of the request path; verified with 15 automated tests, including an end-to-end test over real HTTP, and a browser simulator showing live JSON-RPC calls and latency. Amazon Developer Hackathon 2026.',
     image: '/project-4.png',
-    repo: 'https://github.com/AnmolGarg8/PulmoCare',
+    repo: 'https://github.com/AnmolGarg8/ZeroWaste-Kitchen',
   },
 ]
 

@@ -10,6 +10,7 @@ const techItems = [
   { name: 'Next.js', size: 78 },
   { name: 'FastAPI', size: 78 },
   { name: 'Electron', size: 80 },
+  { name: 'MCP', size: 75 },
   { name: 'SQL', size: 72 },
   { name: 'TensorFlow', size: 75 },
   { name: 'PyTorch', size: 75 },
@@ -21,6 +22,7 @@ const techItems = [
   { name: 'Linux', size: 70 },
   { name: 'Postman', size: 65 },
   { name: 'MySQL', size: 68 },
+  { name: 'pytest', size: 65 },
 ]
 
 const TechStack = () => {

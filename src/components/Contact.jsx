@@ -12,7 +12,7 @@ const Contact = () => {
           <h4>PHONE</h4>
           <p><a href="tel:+919625652435">+91 9625652435</a></p>
           <h4>LOCATION</h4>
-          <p>Delhi, India</p>
+          <p>Noida / Delhi NCR, India</p>
         </div>
         <div className="contact-box">
           <h4>SOCIAL</h4>
