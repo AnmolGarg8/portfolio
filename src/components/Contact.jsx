@@ -22,6 +22,9 @@ const Contact = () => {
           <a className="contact-social" href="https://linkedin.com/in/anmol-garg2005" target="_blank" rel="noopener noreferrer">
             Linkedin <FaArrowUpRightFromSquare style={{ fontSize: '12px', marginLeft: '4px' }} />
           </a>
+          <a className="contact-social" href="https://leetcode.com/u/anmolgarg8/" target="_blank" rel="noopener noreferrer">
+            LeetCode <FaArrowUpRightFromSquare style={{ fontSize: '12px', marginLeft: '4px' }} />
+          </a>
           <a className="contact-social" href="mailto:anmolgarg1605@gmail.com">
             Email <FaArrowUpRightFromSquare style={{ fontSize: '12px', marginLeft: '4px' }} />
           </a>
