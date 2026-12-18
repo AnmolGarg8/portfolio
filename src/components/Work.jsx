@@ -13,12 +13,12 @@ const projects = [
   },
   {
     num: '02',
-    name: 'SAMARTH-AI',
-    category: 'NLP Platform for MSME Onboarding',
-    tools: ['Python', 'FastAPI', 'React.js', 'NLP'],
-    description: 'Developed a customer-facing NLP classification application achieving 80 percent accuracy across 500 MSME taxonomy categories, exposed via a FastAPI backend and React.js web client. Reduced manual classification effort by 70 percent, cutting per-entry processing time from over 10 minutes to under 1 second.',
+    name: 'SAIS: Secure Indigenous AIS',
+    category: 'Indian Navy iDEX DISC 14 Prototype',
+    tools: ['Flutter', 'Android Studio', 'AES-256-GCM', 'iDEX DISC 14'],
+    description: 'Built a secure AIS prototype (Flutter tablet display app) for the Indian Navy\'s iDEX DISC 14 challenge, implementing an ITU-R M.1371 AIS codec, 52-byte AES-256-GCM secure frames, crypto-derived IFF, key rotation with zeroization, and fail-closed transmit modes. Verified with 72 passing automated tests, an Attack Lab, and a core-box simulator.',
     image: '/project-2.png',
-    repo: 'https://github.com/AnmolGarg8/SAMARTH-AI',
+    repo: null,
   },
   {
     num: '03',
@@ -54,15 +54,17 @@ const Work = () => {
                   <div className="work-info">
                     <h4 style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
                       {project.name}
-                      <a 
-                        href={project.repo} 
-                        target="_blank" 
-                        rel="noopener noreferrer"
-                        style={{ color: 'var(--accentColor)', fontSize: '16px', display: 'inline-flex', alignItems: 'center' }}
-                        title="View GitHub Repository"
-                      >
-                        <FaGithub />
-                      </a>
+                      {project.repo && (
+                        <a 
+                          href={project.repo} 
+                          target="_blank" 
+                          rel="noopener noreferrer"
+                          style={{ color: 'var(--accentColor)', fontSize: '16px', display: 'inline-flex', alignItems: 'center' }}
+                          title="View GitHub Repository"
+                        >
+                          <FaGithub />
+                        </a>
+                      )}
                     </h4>
                     <p>{project.category}</p>
                   </div>

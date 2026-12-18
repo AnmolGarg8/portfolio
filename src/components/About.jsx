@@ -7,20 +7,20 @@ const About = () => {
       <div className="about-me">
         <h3>About me</h3>
         <h4 className="about-hook">
-          Systems & AI Engineer building autonomous platforms and full-stack applications.
+          CS & AI Engineer building real-time systems, ML models, and AI agents.
         </h4>
         <p className="para">
-          I am an AI/ML and Systems Engineer pursuing my B.Tech in Artificial Intelligence & Data Science at VIPS Delhi (Expected 2028). 
-          I specialize in building autonomous systems and production full-stack applications in Python, Java, C++, and React.js.
+          I am a Computer Science & AI student pursuing my B.Tech at VIPS Delhi (GPA: 8.67/10.0, Expected 2028). 
+          I build real-time systems, ML models, and AI agents in C++, Python, Java, and React.js, backed by 200+ LeetCode problems solved.
         </p>
         <p className="para">
-          Currently, I am a <strong>Software Engineer Intern at 7rd.ai</strong>, engineering secure platforms for national defense. My key assignments include designing a secure Automatic Identification System (AIS) prototype for the <strong>Indian Navy</strong> and building an integrated drone decision-support platform for the <strong>Indian Army</strong> using real-time UAS telemetry.
+          As a <strong>Software Engineer Intern at 7rd.ai</strong>, I deployed an autonomous AI agent on production VPS infrastructure (cutting manual intervention by 40%), built a Windows native Electron/React/TypeScript ground control app with Vision AI and EW-resilient navigation, and advanced an integrated UAS decision-support platform for the <strong>Indian Army</strong>.
         </p>
         <ul className="about-highlights">
-          <li><strong>Autonomous Cyber Defense:</strong> Built <em>AIRAVAT XDR</em> (real-time threat triage), earning a <strong>National Finalist</strong> position at <em>India Innovates 2026</em>.</li>
-          <li><strong>High-Agency IoT:</strong> Developed <em>NoteNetra</em> (offline cash telemetry), recognized as a <strong>Samsung Top 10 National Semifinalist</strong> out of 20,000+ teams.</li>
-          <li><strong>Agentic Systems & MCP:</strong> Engineered <em>ZeroWaste Kitchen</em>, an open-source MCP server for Alexa+ food memory (Amazon Developer Hackathon 2026).</li>
-          <li><strong>Technical Leadership:</strong> Selected as a <strong>Google Student Ambassador 2026</strong> (representing VIPS Delhi, 1 of ~50 selected nationally).</li>
+          <li><strong>NASA Space Apps 2026:</strong> Named a <strong>Global Nominee</strong> (Team Unsolved Loop) — 1 of 2,128 projects among 33,735 teams globally.</li>
+          <li><strong>Indian Navy iDEX DISC 14:</strong> Built <em>SAIS</em>, a secure indigenous AIS Flutter prototype with AES-256-GCM frames, crypto-derived IFF, and 72 passing automated tests.</li>
+          <li><strong>National Finalist & Top 10:</strong> Built <em>AIRAVAT XDR</em> (<strong>India Innovates 2026</strong> Finalist) and <em>NoteNetra</em> (<strong>Samsung Solve for Tomorrow 2025</strong> Top 10 of 20,000+ teams).</li>
+          <li><strong>Agentic Systems & Leadership:</strong> Engineered <em>ZeroWaste Kitchen</em> (Alexa+ MCP server, &lt;500ms latency) and selected as a <strong>Google Student Ambassador 2026</strong> (1 of ~50 nationally).</li>
         </ul>
       </div>
     </section>

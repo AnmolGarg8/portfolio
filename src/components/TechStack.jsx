@@ -10,6 +10,7 @@ const techItems = [
   { name: 'Next.js', size: 78 },
   { name: 'FastAPI', size: 78 },
   { name: 'Electron', size: 80 },
+  { name: 'Flutter', size: 75 },
   { name: 'MCP', size: 75 },
   { name: 'SQL', size: 72 },
   { name: 'TensorFlow', size: 75 },

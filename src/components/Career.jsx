@@ -4,14 +4,14 @@ const careerData = [
   {
     role: 'Software Engineer Intern',
     company: '7rd.ai (Seven Rounds Defender)',
-    year: '2026-Now',
-    description: 'Building a Windows native ground control interface for an autonomous drone defense platform incorporating Vision AI and EW-resilient navigation. Assigned to design a secure indigenous Automatic Identification System (AIS) prototype for the Indian Navy (encrypted naval communications), and building an integrated drone management platform for the Indian Army aggregating multi-UAS feeds onto a unified geospatial UI with AI analytics.'
+    year: 'Jun–Aug 2026',
+    description: 'Deployed an autonomous AI agent on production VPS infrastructure reducing manual intervention by 40%. Built a Windows native desktop app (Electron, React, TypeScript) for the ground control interface of an autonomous drone defense platform with Vision AI and EW-resilient navigation, and advanced an integrated UAS management and decision-support platform for the Indian Army.'
   },
   {
-    role: 'Google Student Ambassador & India Innovates Finalist',
-    company: 'Google Developer Programs & India Innovates 2026',
+    role: 'NASA Global Nominee, Google Ambassador & Finalist',
+    company: 'NASA Space Apps, Google & India Innovates 2026',
     year: '2026',
-    description: 'Selected as 1 of ~50 Google Student Ambassadors nationally to represent Google\'s developer initiatives at VIPS. Designed and built AIRAVAT XDR, a municipal-grade cyber defense platform featuring real-time anomaly detection, earning a spot as a National Finalist at India Innovates 2026.'
+    description: 'Global Nominee at NASA Space Apps Challenge 2026 (Team Unsolved Loop; 1 of 2,128 projects among 33,735 teams) and 1 of ~50 Google Student Ambassadors nationally. Built SAIS (secure AIS prototype for Indian Navy iDEX DISC 14), AIRAVAT XDR (India Innovates 2026 National Finalist), and ZeroWaste Kitchen (Alexa+ MCP server).'
   },
   {
     role: 'Samsung Top 10 Semifinalist & Hackathon Winner',
