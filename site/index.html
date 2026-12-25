@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08090b">
+  <title>Anmol Garg — Software Engineer</title>
+  <meta name="description" content="Anmol Garg, software engineer in Noida, India. Explore real-time systems, applied AI and embedded projects, from ground control at 7rd.ai to lunar route planning.">
+  <meta property="og:title" content="Anmol Garg — Software Engineer">
+  <meta property="og:description" content="Software engineering at 7rd.ai, a lunar route planner for NASA Space Apps and experiments in embedded systems.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/ag.svg">
+  <link rel="preload" href="assets/geist.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="lunar.css">
+  <script defer src="demos.js"></script>
+  <script defer src="app.js"></script>
+  <script defer src="lunar.js"></script>
+</head>
+<body id="home">
+<div id="launch" aria-hidden="true">
+ <div class="eclipse">
+  <div class="corona"></div>
+  <div class="darkside"></div>
+  <img class="insignia" src="assets/ag.svg" alt="" width="100" height="57">
+  <svg class="trajectory" viewBox="0 0 520 360" fill="none">
+   <g transform="rotate(-27 260 180)">
+    <ellipse cx="260" cy="180" rx="243" ry="68" stroke="#ffbb8f" stroke-width=".9" stroke-opacity=".23" stroke-dasharray="2 5"/>
+    <path d="M17 180a243 68 0 0 0 486 0a243 68 0 0 0-486 0" pathLength="100" stroke="#ff965a" stroke-width="1.6" class="trace"/>
+   </g>
+   <circle cx="260" cy="180" r="152" stroke="#fff" stroke-opacity=".22" stroke-width="5" stroke-dasharray="1 8.95"/>
+   <circle cx="260" cy="180" r="165" stroke="#fff" stroke-opacity=".12"/>
+   <path d="M260 6v14M260 340v14M86 180h14M420 180h14" stroke="#fb9359"/>
+  </svg>
+  <span class="callsign">Anmol Garg</span>
+ </div>
+</div>
+<script>
+(() => {
+ const overlay = document.getElementById('launch');
+ const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+ const slot = 'ag.lunar-intro.1';
+ let cleanup = () => {};
+ function play(replay) {
+   cleanup();
+   if (reduced.matches) return;
+   if (replay) {window.scrollTo({top:0,behavior:'instant'}); document.querySelector('.brand').focus({preventScroll:true});}
+   overlay.classList.add('playing');
+   const events = ['pointerdown','wheel','keydown','touchstart'];
+   let timeout;
+   cleanup = () => {
+     clearTimeout(timeout);
+     events.forEach(e => window.removeEventListener(e,cleanup,true));
+     overlay.classList.remove('playing');
+   };
+   events.forEach(e => window.addEventListener(e,cleanup,{capture:true,passive:true}));
+   timeout = setTimeout(cleanup,1700);
+ }
+ let seen = !!location.hash;
+ try {seen ||= sessionStorage.getItem(slot)==='1'; sessionStorage.setItem(slot,'1')} catch {}
+ if (!seen) play(false);
+ document.addEventListener('DOMContentLoaded',() => {
+   const replay = document.getElementById('replay');
+   replay.hidden = reduced.matches;
+   replay.onclick = () => play(true);
+   reduced.addEventListener?.('change',() => { cleanup(); replay.hidden = reduced.matches; });
+ });
+})();
+</script>
+
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.55 11.55 0 0 0-3.65 22.5c.58.1.79-.25.79-.56v-2.16c-3.21.7-3.89-1.36-3.89-1.36-.52-1.34-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.71 1.25 3.37.96.11-.75.41-1.25.74-1.54-2.56-.29-5.26-1.28-5.26-5.71 0-1.26.45-2.3 1.19-3.11-.12-.3-.51-1.48.11-3.07 0 0 .97-.31 3.18 1.19a11 11 0 0 1 5.77 0c2.21-1.5 3.18-1.19 3.18-1.19.63 1.59.23 2.77.12 3.07a4.5 4.5 0 0 1 1.19 3.11c0 4.44-2.71 5.41-5.28 5.7.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.79.56A11.55 11.55 0 0 0 12 .7Z"/></symbol>
+  <symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M20.45 1.5H3.55A2 2 0 0 0 1.5 3.5v17a2 2 0 0 0 2.05 2h16.9a2 2 0 0 0 2.05-2v-17a2 2 0 0 0-2.05-2ZM7.75 19.3h-3.1v-10h3.1v10ZM6.2 7.9a1.8 1.8 0 1 1 0-3.6 1.8 1.8 0 0 1 0 3.6Zm13.1 11.4h-3.1v-4.86c0-1.16-.02-2.66-1.62-2.66-1.62 0-1.87 1.26-1.87 2.58v4.94H9.6v-10h2.98v1.36h.05c.42-.79 1.43-1.62 2.94-1.62 3.15 0 3.73 2.07 3.73 4.77Z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></symbol>
+  <symbol id="file" viewBox="0 0 24 24"><path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M13 2v7h7M8 13h8m-8 4h6"/></symbol>
+  <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.3"/><rect x="14" y="3" width="7" height="7" rx="1.3"/><rect x="3" y="14" width="7" height="7" rx="1.3"/><rect x="14" y="14" width="7" height="7" rx="1.3"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+</svg>
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#home" aria-label="Anmol Garg home"><img src="assets/ag.svg" width="59" height="34" alt=""></a>
+  <nav aria-label="Main" id="nav">
+    <a href="#home" aria-current="location">Home</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#contact">Contact</a>
+  </nav>
+  <a class="button resume" href="Anmol-Garg-Resume.pdf" target="_blank" rel="noopener"><svg><use href="#file"/></svg>Resume</a>
+  <button id="toggle" aria-expanded="false" aria-controls="nav" aria-label="Toggle navigation" hidden><svg viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></svg></button>
+ </div>
+</header>
+<main id="main">
+<section class="intro" aria-labelledby="name">
+ <div class="wrap hero">
+  <div class="copy">
+   <div class="available"><i></i>Open to internships</div>
+   <h1 id="name">Anmol Garg<span>.</span></h1>
+   <p class="role">Software Engineer</p>
+   <p class="lead">I build real-time systems and AI tools, from drone ground control at <strong>7rd.ai</strong> to lunar route planning for <strong>NASA Space Apps</strong>.</p>
+   <div class="actions">
+    <a href="#projects" class="button primary"><svg><use href="#grid"/></svg>View projects</a>
+    <div class="social">
+     <a aria-label="GitHub" title="GitHub" href="https://github.com/AnmolGarg8"><svg><use href="#github"/></svg></a>
+     <a aria-label="LinkedIn" title="LinkedIn" href="https://www.linkedin.com/in/anmol-garg2005/"><svg><use href="#linkedin"/></svg></a>
+     <a aria-label="Email Anmol" title="Email Anmol" href="mailto:anmolgarg1605@gmail.com"><svg><use href="#mail"/></svg></a>
+    </div>
+   </div>
+  </div>
+  <div class="scene">
+   <div class="orbit" aria-hidden="true"></div>
+   <img class="moon" src="assets/moon.webp" alt="" width="1280" height="1280" fetchpriority="high">
+   <div class="surface" id="lunar">
+    <canvas id="globe" tabindex="0" hidden aria-label="Interactive Moon. Drag or use arrow keys to rotate. Press Space to pause or play and Home to reset." role="group"></canvas>
+    <div id="pins" hidden></div>
+   </div>
+   <div class="lunar-tools" hidden>
+    <button class="spin" aria-label="Pause rotation" title="Pause rotation"><svg viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></svg></button>
+    <button class="enlarge" aria-haspopup="dialog" aria-controls="observatory"><svg viewBox="0 0 24 24"><path d="M3 9V4h5M16 4h5v5M21 15v5h-5M8 20H3v-5"/></svg>Explore Moon</button>
+   </div>
+   <svg class="orbit-front" aria-hidden="true" viewBox="0 0 600 600">
+    <defs><linearGradient id="trail" x1="0" x2="1" y1="1" y2="0"><stop stop-color="#ff8247" stop-opacity=".8"/><stop offset=".6" stop-color="#ffac76"/><stop offset="1" stop-color="#ffc294" stop-opacity=".3"/></linearGradient></defs>
+    <g transform="rotate(-27 300 300)">
+     <path d="M-72 300a372 103 0 0 0 744 0" stroke="url(#trail)" fill="none" stroke-width="1.3"/>
+     <path d="M-72 300a372 103 0 0 1 744 0" stroke="#ff9b60" stroke-dasharray="3 6" stroke-opacity=".6" fill="none" mask="url(#hidden-side)"/>
+     <mask id="hidden-side"><rect x="-80" width="760" height="600" fill="white"/><circle cx="300" cy="300" r="267" fill="black"/></mask>
+     <g class="beacon"><circle cx="58" cy="378.2" r="7" fill="#ff702e"/><circle cx="58" cy="378.2" r="3.5" fill="#fff3de"/></g>
+    </g>
+   </svg>
+   <a class="feature" href="#lightpath" data-project="lightpath" aria-label="Explore LightPath, lunar route planner">
+    <svg class="leader" viewBox="0 0 114 65" aria-hidden="true"><path d="M8 8l49 49h56" fill="none" stroke="currentColor"/><circle cx="8" cy="8" r="3" fill="#ff793e"/><circle cx="8" cy="8" r="7" fill="none" stroke="#fb8857"/></svg>
+    <span><b>LightPath</b><small>Lunar route planner</small></span><svg class="expand"><use href="#plus"/></svg>
+   </a>
+  </div>
+ </div>
+</section>
+<section class="honors" aria-label="Recognition">
+ <div class="wrap awards">
+  <div><img src="assets/nasa.svg" alt="" width="61" height="51"><span>NASA Space Apps<small>Global Nominee · 2026</small></span></div>
+  <div><img src="assets/google.png" alt="" width="36" height="36"><span>Google<small>Student Ambassador · 2026</small></span></div>
+  <a href="https://images.samsung.com/is/content/samsung/assets/in/solvefortomorrow/2025/solvefortomorrow-40_teams.pdf" target="_blank" rel="noopener"><img src="assets/samsung.svg" alt="Samsung" width="97" height="34"><span>Solve for Tomorrow<small>National Semifinalist · 2025</small></span></a>
+ </div>
+</section>
+<section id="projects" class="wrap block">
+ <div class="heading"><h2>Selected projects<span>.</span></h2><a class="text-link" href="https://github.com/AnmolGarg8?tab=repositories"><svg><use href="#github"/></svg>All repositories</a></div>
+ <div class="projects">
+  <article id="lightpath">
+   <div class="art terrain" aria-hidden="true"><img src="assets/moon.webp" width="1280" height="1280" alt="" loading="lazy">
+    <svg viewBox="0 0 600 264"><path d="M60 219 109 184 174 193 218 135 303 128 362 70 446 97 532 45" fill="none" stroke="#ff9b5e" stroke-width="2.5" stroke-dasharray="7 5"/><g fill="#ff7e39" stroke="#ffdfb9" stroke-width="2"><circle cx="60" cy="219" r="6"/><circle cx="218" cy="135" r="5"/><circle cx="362" cy="70" r="5"/><circle cx="532" cy="45" r="6"/></g><circle cx="532" cy="45" r="15" stroke="#ff9b5e" fill="none"/></svg>
+   </div>
+   <a class="source" href="https://github.com/AnmolGarg8/LightPath" aria-label="LightPath on GitHub" title="View on GitHub"><svg><use href="#github"/></svg></a>
+   <h3>LightPath</h3>
+   <p>A rover’s shortest route can fall into shadow. Our planner uses terrain and departure time to find a sunlit path across the lunar south pole.</p>
+   <div class="stack">Python · TypeScript · A* search</div>
+   <details><summary data-action="Try a sample route">Engineering notes</summary><div class="story">
+    <p>For NASA Space Apps, we added time to the search state. A rover can reach the same point twice and face different lighting or lose its line of sight to Earth.</p>
+    <template><div class="demo">
+     <h4>Move the shadow</h4>
+     <p>Move the departure slider to see the shortest open path around craters and the blue shadow.</p>
+     <svg id="route" viewBox="0 0 560 240" role="img" aria-label="Sample route on synthetic terrain"></svg>
+     <label for="time">Departure <output id="timeLabel" for="time"></output></label>
+     <input type="range" id="time" min="0" max="12" value="3">
+     <div id="distance" role="status"></div>
+     <small>Illustrative model with a fixed shadow per departure. The full solver tracks changes during travel.</small>
+    </div></template>
+    <h4>How we tested it</h4><p>The routing tests check moving shadows against a brute-force search on synthetic terrain. They also cover blocked corners, unsafe starts and departures that leave too little light.</p>
+    <div class="links"><a href="https://github.com/AnmolGarg8/LightPath">Source code</a><a href="https://github.com/AnmolGarg8/LightPath/blob/main/tests/test_routing.py">Routing tests</a></div>
+   </div></details>
+  </article>
+  <article id="airavat">
+   <div class="art"><img src="assets/airavat.webp" alt="AIRAVAT security dashboard concept" loading="lazy" width="900" height="900"></div>
+   <a class="source" href="https://github.com/AnmolGarg8/AirawatXdr" aria-label="AIRAVAT XDR on GitHub" title="View on GitHub"><svg><use href="#github"/></svg></a>
+   <h3>AIRAVAT XDR</h3>
+   <p>With a team of four, I combined network anomaly detection and phishing classification into a single risk score for incident triage.</p>
+   <div class="stack">Python · scikit-learn · FastAPI</div>
+   <details><summary data-action="Simulate risk scoring">Engineering notes</summary><div class="story">
+    <h4>One incident, multiple signals</h4><p>An unusual sign-in and a suspicious email can look unrelated. We combined an Isolation Forest model for unusual activity with a language classifier for phishing. We built the service with FastAPI and a React dashboard. The public Streamlit prototype also factors in IP risk.</p>
+    <h4>Prototype results</h4><p>Our team measured response times under two seconds and a false-positive rate below 5% in project tests. The prototype simulates response actions. AIRAVAT was a national finalist at India Innovates 2026.</p>
+    <div class="links"><a href="https://github.com/AnmolGarg8/AirawatXdr">Source code</a><a href="https://www.airavatxdr.in/">Project site</a></div>
+   </div></details>
+  </article>
+  <article id="pulmowarn">
+   <div class="art lungs"><img src="assets/pulmo.webp" alt="Illustration of the bronchial tree from PulmoWarn" width="800" height="640" loading="lazy"></div>
+   <a class="source" href="https://github.com/AnmolGarg8/Pulmowarn" aria-label="PulmoWarn on GitHub" title="View on GitHub"><svg><use href="#github"/></svg></a>
+   <h3>PulmoWarn</h3>
+   <p>I built an ESP32 bench prototype that listens for sustained sound patterns. A separate web simulator shows what a second sensor could add.</p>
+   <div class="stack">C++ · ESP32 · I²S · JavaScript</div>
+   <details><summary data-action="Compare sound patterns">Engineering notes</summary><div class="story">
+    <h4>What the hardware measures</h4><p>An INMP441 microphone sends digital audio to an ESP32. The firmware looks for energy in a target frequency band over time, so a short burst of noise needn’t trigger the buzzer.</p>
+    <h4>What the demo simulates</h4><p>Try the sample sounds in the live lab, then compare the alert times in the overnight simulator. CO₂ readings and notifications are simulated. This is a bench experiment without clinical validation.</p>
+    <div class="links"><a href="https://pulmocare-flame.vercel.app/#lab">Try sample audio</a><a href="https://github.com/AnmolGarg8/Pulmowarn">Source code</a></div>
+   </div></details>
+  </article>
+  <article id="zerowaste">
+   <div class="art terminal" aria-hidden="true"><div><i></i><i></i><i></i><pre><b>tools/call</b>  shopping_gap
+<span>{</span>
+  "have":    <em>["chicken", "spinach"]</em>,
+  "missing": <em>["cream", "garlic"]</em>
+<span>}</span></pre></div></div>
+   <a class="source" href="https://github.com/AnmolGarg8/zerowaste-kitchen" aria-label="ZeroWaste Kitchen on GitHub" title="View on GitHub"><svg><use href="#github"/></svg></a>
+   <h3>ZeroWaste Kitchen</h3>
+   <p>Five tools give a voice assistant a memory of the pantry. They track expiry dates and turn a recipe into a list of just the missing ingredients.</p>
+   <div class="stack">Python · FastMCP · SQLite · pytest</div>
+   <details><summary data-action="Try the pantry tool">Engineering notes</summary><div class="story">
+    <h4>Working within 500 milliseconds</h4><p>I kept language model calls out of the server. Each request runs a deterministic inventory operation against SQLite and returns structured data plus a short sentence the assistant can read aloud.</p>
+    <h4>Testing the boundary</h4><p>The integration test starts a local HTTP server, discovers all five tools through an MCP client and checks each call against the latency budget. A simulator plays the Alexa+ role for the Amazon Developer Hackathon demo.</p>
+    <div class="links"><a href="https://github.com/AnmolGarg8/zerowaste-kitchen">Source code</a><a href="https://github.com/AnmolGarg8/zerowaste-kitchen/blob/main/tests/test_mcp_e2e.py">HTTP integration test</a></div>
+   </div></details>
+  </article>
+  <article id="notenetra">
+   <div class="art"><img src="assets/note.webp" alt="Concept illustration of a NoteNetra cash ledger" width="850" height="850" loading="lazy"></div>
+   <a class="source" href="https://github.com/AnmolGarg8/Note" aria-label="NoteNetra on GitHub" title="View on GitHub"><svg><use href="#github"/></svg></a>
+   <h3>NoteNetra</h3>
+   <p>I designed an ESP32 cash ledger for shopkeepers who rely on paper records, targeting 1,000+ transactions a day.</p>
+   <div class="stack">C++ · ESP32 · Python · Firebase</div>
+   <details><summary data-action="Explore the hardware">Engineering notes</summary><div class="story">
+    <h4>From a cash sale to a record</h4><p>The device captures cash transactions at the counter and syncs them to a cloud ledger. I worked with shopkeepers to validate how those records could document a business’s cash flow over time.</p>
+    <h4>Samsung Solve for Tomorrow</h4><p>Our team, Killnoymous, was one of ten semifinalists in the AI category and one of 40 across India in 2025.</p>
+    <div class="links"><a href="https://github.com/AnmolGarg8/Note">Web repository</a><a href="https://images.samsung.com/is/content/samsung/assets/in/solvefortomorrow/2025/solvefortomorrow-40_teams.pdf">Samsung shortlist</a></div>
+   </div></details>
+  </article>
+  <article id="sais">
+   <div class="art"><img src="assets/sais.webp" alt="Concept of the SAIS maritime tablet interface" width="820" height="820" loading="lazy"></div>
+   <h3>SAIS</h3>
+   <p>I built a Flutter tablet prototype for secure vessel identification and tested message handling with a simulated radio link.</p>
+   <div class="stack">Flutter · Dart · AIS · AES-256-GCM</div>
+   <details><summary data-action="Track sample vessels">Engineering notes</summary><div class="story">
+    <h4>Safe failure</h4><p>For the Indian Navy’s iDEX DISC 14 challenge, I implemented a maritime message codec and a secure frame format. The application stops transmission when the required security checks fail.</p>
+    <h4>Test scope</h4><p>I used a simulator and 72 passing automated tests to check the prototype. Physical radio performance and shipboard use are outside that test scope.</p>
+    <div class="links"><a href="Anmol-Garg-Resume.pdf">Project summary in résumé</a></div>
+   </div></details>
+  </article>
+ </div>
+</section>
+<section id="experience" class="wrap block split">
+ <h2>Experience<span>.</span></h2>
+ <div class="entry">
+  <div class="meta">June – August 2026 &nbsp; / &nbsp; Delhi, India</div>
+  <h3>Software Engineer Intern</h3>
+  <div class="company">7rd.ai · Seven Rounds Defender</div>
+  <ul>
+   <li>Built the Windows ground control app for a drone platform using Electron, React and TypeScript.</li>
+   <li>Helped design a map interface that brings live video and sensor feeds from multiple aircraft into one view.</li>
+   <li>Deployed an AI agent on a production server to automate operational tasks, reducing manual intervention by <strong>40%</strong>.</li>
+  </ul>
+ </div>
+</section>
+<section id="about" class="wrap block split">
+ <div><h2>About me<span>.</span></h2><img class="portrait" src="assets/anmol.jpg" width="188" height="188" loading="lazy" alt="Anmol Garg"></div>
+ <div class="entry">
+  <h3>Noida, India</h3>
+  <p>I’m studying AI and Data Science at Vivekananda Institute of Professional Studies in Delhi. I’m most interested in what happens between a sensor reading and a software decision. When should a sound trigger an alert? How long can a rover wait before its route goes dark?</p>
+  <p>I work mostly in C++, Python and TypeScript. I also practice algorithms on <a href="https://leetcode.com/u/anmolgarg8/">LeetCode</a> and <a href="https://www.codechef.com/users/anmolgarg8">CodeChef</a>.</p>
+  <dl><div><dt>B.Tech · Expected 2028</dt><dd>8.67 / 10 GPA</dd></div><div><dt>LeetCode</dt><dd>200+ problems solved</dd></div><div><dt>Supernova Hackathon 2025</dt><dd>First place</dd></div></dl>
+ </div>
+</section>
+<section id="contact" class="block contact">
+ <div class="wrap"><div class="available"><i></i>Open to internships</div>
+ <h2>Get in touch<span>.</span></h2>
+ <p>I’m looking for software engineering and applied AI internships.</p>
+ <div class="actions"><a class="button primary" href="mailto:anmolgarg1605@gmail.com"><svg><use href="#mail"/></svg>anmolgarg1605@gmail.com</a><button class="button" id="copy" aria-live="polite" hidden>Copy email</button></div>
+ </div>
+</section>
+</main>
+<footer class="wrap"><small>© 2026 Anmol Garg</small><div><button id="replay" hidden>Replay intro</button><a href="https://github.com/AnmolGarg8">GitHub</a><a href="https://www.linkedin.com/in/anmol-garg2005/">LinkedIn</a><a href="#home">Back to top</a></div></footer>
+<dialog aria-labelledby="projectName"><div class="dialog-bar"><h3 id="projectName"></h3><button aria-label="Close project"><svg><use href="#plus"/></svg></button></div><div id="content"></div></dialog>
+<dialog id="observatory" aria-labelledby="obs-title">
+ <div class="dialog-bar"><h3 id="obs-title">Lunar explorer<span>.</span></h3><button aria-label="Close lunar explorer"><svg><use href="#plus"/></svg></button></div>
+ <div class="lab">
+  <div class="space">
+   <div class="lab-mount"></div>
+   <div class="coords" aria-hidden="true"></div>
+   <div class="lab-controls">
+    <button class="spin" title="Pause rotation" aria-label="Pause rotation"><svg viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></svg></button>
+    <button id="resetMoon" title="Reset view" aria-label="Reset view"><svg viewBox="0 0 24 24"><path d="M4 10a8.5 8.5 0 1 1 1.6 7M4 4v6h6"/></svg></button>
+   </div>
+  </div>
+  <section class="settings">
+   <h4>Landing sites</h4>
+   <p>Drag the Moon to rotate it, or select a landing site to bring it into view.</p>
+   <div id="missions"></div>
+   <p class="site-position" aria-live="polite"></p>
+   <label for="sun">Sun angle <output for="sun" id="angle"></output></label>
+   <input type="range" id="sun" min="-135" max="135" step="1" value="-91">
+   <div class="range-ticks"><span>Left</span><span>Full</span><span>Right</span></div>
+   <p>On the Moon, a change in lighting can close a rover’s path. Try different departure times in the route demo.</p>
+   <button id="planRoute" class="button primary"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M9 6h7a3 3 0 0 1 0 6H8a3 3 0 0 0 0 6h7"/></svg>Try LightPath</button>
+  </section>
+ </div>
+ <div class="credits">Illustrative lighting and enhanced relief. <a href="https://science.nasa.gov/svs/cgi-moon-kit/" target="_blank" rel="noopener">LRO maps by NASA Goddard / Ernie Wright</a> · <a href="https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_sites.html" target="_blank" rel="noopener">Landing coordinates</a></div>
+</dialog>
+</body>
+</html>
