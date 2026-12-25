@@ -106,7 +106,7 @@ details[open] summary:after{content:"−"}
 .entry li{padding-left:5px;margin-top:12px}
 .entry p{margin:20px 0}
 .entry a,.links a{color:white;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--accent)}
-.portrait{margin-top:32px;border-radius:18px;object-fit:cover}
+.portrait{margin-top:32px;border-radius:18px;object-fit:cover;object-position:center 35%;width:min(calc(100% - 40px),380px);height:auto;aspect-ratio:1/1;display:block}
 dl>div{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-top:1px solid var(--line)}
 dd{color:#c7c8d1;text-align:right}
 .contact{border-block:1px solid var(--line);position:relative;background:radial-gradient(ellipse at 85% 170%,#492215,transparent 60%)}
@@ -191,8 +191,8 @@ input[type=range]{width:100%;accent-color:var(--accent);height:32px;cursor:point
  article h3{margin-top:20px}
  .stack,.meta{font-size:.81rem}
  .terminal>div{font-size:min(2.75vw,1rem)}
- .split>div:has(.portrait){display:flex;align-items:center;justify-content:space-between}
- .portrait{width:80px;height:80px;margin:0}
+ .split>div:has(.portrait){display:block}
+ .portrait{width:min(100%,300px);height:auto;margin:24px 0 0}
  .entry h3{font-size:1.5rem}
  .entry p{margin:14px 0}
  dl>div{font-size:.94rem}
